@@ -2,7 +2,7 @@ name: KSC-Daten aktualisieren
 
 on:
   schedule:
-    - cron: "4,24,44 * * * *"
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
   push:
     paths: ["update.py", ".github/workflows/update.yml"]
